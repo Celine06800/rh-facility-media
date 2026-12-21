@@ -33,3 +33,38 @@ Notre série « Résolution 2027 » en 5 étapes : faire le point, noter les éc
 Sources :
 - Art. L. 6315-1 C. trav. (version du 31/12/2025) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053279288
 - Calendrier 1-4-8 et rappel 30 jours : post publié du 10/11/2026 ; création auto des entretiens en Pro/Premium : app/client/salaries/page.js l. 187-189
+
+## Comparatif. Mercredi 27/01/2027 11:00 · vidéo 23 s sans son · comparatif Lucca
+
+Demandé par Céline le 21/12/2026. Faits repris de rh-facility/lib/comparatifs.js (pages rh-facility.fr/comparatif).
+
+Visuel : `linkedin/2027-01-27-comparatif-lucca.mp4` → https://celine06800.github.io/rh-facility-media/linkedin/2027-01-27-comparatif-lucca.mp4
+
+Texte :
+
+Suite SIRH complète ou outil ciblé : quel logiciel RH pour une petite PME ?
+
+Lucca est une suite SIRH modulaire : congés et absences, notes de frais, entretiens, dossiers du personnel… Elle s'adresse surtout aux PME et ETI qui veulent digitaliser plusieurs processus RH, module par module.
+
+RH Facility est plus simple et plus ciblé : ne manquer aucune obligation RH.
+• des alertes 30 et 7 jours avant chaque échéance (visites médicales, entretiens, habilitations, DUERP, fins de CDD…) ;
+• un espace salarié pour les congés, absences, arrêts et télétravail ;
+• une mise en place rapide et accompagnée ;
+• un prix fixe par entreprise, salariés illimités, sans engagement, avec une offre Free à 0 €.
+
+Choisissez Lucca si vous voulez équiper plusieurs processus RH dans une suite modulaire.
+Choisissez RH Facility si votre priorité est simple : être en règle, vite, sans projet SIRH lourd.
+
+RH Facility n'est pas une suite SIRH complète, et c'est volontaire.
+
+Les informations sur Lucca décrivent son positionnement général, d'après notre comparatif : ses offres et ses prix évoluent, consultez son site.
+
+Le comparatif complet : https://www.rh-facility.fr/comparatif/rh-facility-vs-lucca
+
+Et vous, plusieurs processus à digitaliser, ou d'abord être en règle ? 👇
+
+#RH #PME #SIRH #LogicielRH #Dirigeant
+
+Premier commentaire :
+
+Trois indicateurs RH simples à suivre en PME (absentéisme, turnover, entretiens en retard) : https://www.rh-facility.fr/blog/rps-indicateurs-rh-anticiper-reglementation-europeenne

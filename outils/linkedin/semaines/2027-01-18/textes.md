@@ -32,3 +32,36 @@ Sources :
 - Art. R. 243-59 CSS (version du 01/01/2026) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053220874
 - Article du blog du 30/11/2026 : https://www.rh-facility.fr/blog/risques-controle-urssaf-pme
 - Modules dpae, contrats, documents, variables dans Start : lib/offres.js
+
+## Comparatif. Mercredi 20/01/2027 11:00 · vidéo 24 s sans son · comparatif Silae
+
+Demandé par Céline le 21/12/2026. Faits repris de rh-facility/lib/comparatifs.js (pages rh-facility.fr/comparatif).
+
+Visuel : `linkedin/2027-01-20-comparatif-silae.mp4` → https://celine06800.github.io/rh-facility-media/linkedin/2027-01-20-comparatif-silae.mp4
+
+Texte :
+
+Votre expert-comptable fait votre paie sur Silae ? RH Facility ne la remplace pas. Il la prépare.
+
+Silae est un logiciel de paie professionnel, très utilisé par les cabinets d'expertise comptable et les gestionnaires de paie. Sa vocation : produire des bulletins fiables et à jour.
+
+RH Facility n'est pas un logiciel de paie. Il intervient en amont, côté entreprise :
+• il suit les échéances RH de chaque salarié et vous alerte avant (visites médicales, entretiens, habilitations, DUERP, fins de CDD…) ;
+• il rassemble les variables du mois (absences, congés, primes, heures) ;
+• il envoie à votre expert-comptable un récapitulatif clair, prêt à saisir dans son outil de paie.
+
+Silae s'impose quand vous, ou votre cabinet, voulez un moteur de paie professionnel. RH Facility s'adresse au dirigeant de PME qui veut suivre lui-même ses obligations RH, sans toucher à l'outil de paie.
+
+Experts-comptables : l'accès multi-sociétés de RH Facility vous permet aussi de suivre les échéances de plusieurs clients depuis un seul accès.
+
+Les informations sur Silae décrivent son positionnement général, d'après notre comparatif : ses offres et ses prix évoluent, consultez son site.
+
+Le comparatif complet : https://www.rh-facility.fr/comparatif/rh-facility-vs-silae
+
+Et chez vous, comment les variables arrivent-elles chez votre comptable ? 👇
+
+#RH #PME #ExpertComptable #Paie #Dirigeant
+
+Premier commentaire :
+
+Côté paie, notre checklist après la hausse du SMIC du 1er décembre 2026 : https://www.rh-facility.fr/blog/smic-decembre-2026-checklist-paie-pme
